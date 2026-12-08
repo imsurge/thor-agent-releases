@@ -4,8 +4,6 @@
 
 The IMSURGE Thor Agent sends CSV event reports created by Instantel THOR to IMSURGE. It runs as a Windows service and continues uploading when the settings window is closed or no user is signed in. The tray application provides status, configuration, and historical replay controls.
 
-This repository contains installer downloads, checksums, and installation guidance. Application source code is not distributed here. GitHub's automatic **Source code** archives contain this repository's documentation; use the `.exe` asset to install the agent.
-
 ## Documentation
 
 See the [IMSURGE Thor Agent documentation](https://docs.imsurge.com/docs/integration_resources/agents/instantel-thor/) for requirements, installation, configuration, usage, and troubleshooting.
